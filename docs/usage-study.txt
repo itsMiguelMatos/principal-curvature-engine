@@ -1,0 +1,13 @@
+UV dot: 2.000000
+Raw second-form eigenvalues: 1.605551, -5.605551
+Principal values: 1.000000, -1.000000
+Principal axes dot: 0.00
+Direction  0 deg: +1.000000
+Direction 30 deg: +0.500000
+Direction 45 deg: +0.000000
+Direction 60 deg: -0.500000
+Direction 90 deg: -1.000000
+Torus v= 0.00000: k1=-0.250000 k2=-1.000000 K=+0.250000 ELLIPTIC
+Torus v= 1.57080: k1=+0.000000 k2=-1.000000 K=-0.000000 PARABOLIC
+Torus v= 3.14159: k1=+0.500000 k2=-1.000000 K=-0.500000 HYPERBOLIC
+Small curvature: k1=1.00e-12 k2=1.00e-12 ELLIPTIC
